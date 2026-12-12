@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Tiger AI Animation</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">🐯</div>
+      <div><h1>Tiger AI Animation</h1><p>Text se 2D kahani ka video</p></div>
+    </header>
+
+    <section class="panel">
+      <label for="story">अपनी कहानी लिखें</label>
+      <textarea id="story" rows="6" placeholder="उदाहरण: एक बहादुर लड़के को बिजली की सुपरपावर मिलती है..."></textarea>
+
+      <div class="two">
+        <div>
+          <label for="style">वीडियो स्टाइल</label>
+          <select id="style">
+            <option>2D Anime</option>
+            <option>Cartoon</option>
+            <option>Fantasy Anime</option>
+          </select>
+        </div>
+        <div>
+          <label for="language">भाषा</label>
+          <select id="language">
+            <option>हिंदी</option>
+            <option>English</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="duration">वीडियो की लंबाई का लक्ष्य</label>
+      <select id="duration">
+        <option value="30">30 सेकंड</option>
+        <option value="60">1 मिनट</option>
+        <option value="120" selected>2 मिनट</option>
+        <option value="180">3 मिनट</option>
+        <option value="custom">कई सीन जोड़कर लंबा वीडियो</option>
+      </select>
+
+      <button id="generate">वीडियो बनाने की तैयारी करें</button>
+      <p class="note">यह शुरुआती ऐप प्रोटोटाइप है। असली AI वीडियो जनरेशन जोड़ने के लिए सुरक्षित AI सर्वर/API कनेक्शन जरूरी होगा।</p>
+    </section>
+
+    <section class="panel">
+      <h2>आपका प्रोजेक्ट</h2>
+      <div id="result" class="result">अभी कोई कहानी तैयार नहीं हुई।</div>
+      <button id="copy" class="secondary" disabled>कहानी और सेटिंग कॉपी करें</button>
+    </section>
+    <footer>Free project • कोई coin या credit counter नहीं</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

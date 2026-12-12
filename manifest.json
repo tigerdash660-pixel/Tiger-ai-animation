@@ -1,0 +1,9 @@
+{
+  "name": "Tiger AI Animation",
+  "short_name": "Tiger AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#111827",
+  "description": "Text se 2D animation video project banane ka starter app"
+}
